@@ -1,3 +1,5 @@
+![A photo is flicked out of a phone and lands on a computer screen](.github/readme-assets/hero.svg)
+
 # Phone-to-PC
 
 **Phone-to-PC** is a local-network bridge that lets an Android phone send images to a computer. The repository now contains a more reliable first version of the original gesture proof of concept: a dependency-light Python gateway for the PC and a native Kotlin Android client with a foreground background service.
